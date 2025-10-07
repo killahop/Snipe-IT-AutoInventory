@@ -46,7 +46,8 @@ Questo script PowerShell raccoglie informazioni hardware e software di una macch
 ---
 
 ## Esecuzione
-```powershell -ExecutionPolicy Bypass -File .\Snipe-IT-AutoInventory.ps1
+```
+powershell -ExecutionPolicy Bypass -File .\Snipe-IT-AutoInventory.ps1
 ```
 - Il CSV verrà salvato e aperto automaticamente.
 - Se Snipe-IT è configurato correttamente, i dati saranno inviati automaticamente.
@@ -104,7 +105,8 @@ This PowerShell script collects hardware and software information from a Windows
 ---
 
 ## Usage
-```powershell -ExecutionPolicy Bypass -File .\Snipe-IT-AutoInventory.ps1
+```
+powershell -ExecutionPolicy Bypass -File .\Snipe-IT-AutoInventory.ps1
 ```
 - The CSV file will be saved and opened automatically.
 - If Snipe-IT is correctly configured, data will be sent automatically.
