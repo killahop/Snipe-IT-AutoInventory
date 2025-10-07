@@ -61,6 +61,15 @@ powershell -ExecutionPolicy Bypass -File .\Snipe-IT-AutoInventory.ps1
 
 ---
 
+---
+## Donazioni
+
+Se vuoi supportare lo sviluppo di Snipe-IT-Autoinventory, puoi fare una donazione tramite PayPal:
+
+[Click qui per donare](https://www.paypal.com/donate/?hosted_button_id=VPSS3AQBPAVAS)
+
+---
+
 ### English 🇬🇧
 
 ## Description
@@ -117,4 +126,12 @@ powershell -ExecutionPolicy Bypass -File .\Snipe-IT-AutoInventory.ps1
 - If the serial number is missing, a value like `N/A-PCNAME` will be generated.
 - Customize Snipe-IT custom fields by editing the payload in `Send-ToSnipeIT`.
 - The script automatically handles manufacturer creation if it does not exist.
+
+## Donations
+
+If you want to support the development of Snipe-IT-Autoinventory, you can make a donation via PayPal:
+
+[Click here to donate](https://www.paypal.com/donate/?hosted_button_id=VPSS3AQBPAVAS)
+
+---
 
